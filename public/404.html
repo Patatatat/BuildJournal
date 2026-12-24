@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BuildJournal — Redirecting</title>
+    <script>
+      (function () {
+        var repoBase = '/BuildJournal/';
+        var path = window.location.pathname;
+        var hash = window.location.hash || '#/';
+        if (path.indexOf(repoBase) === 0) {
+          var rest = path.slice(repoBase.length);
+          window.location.replace(repoBase + (rest && hash === '#/' ? '#/' + rest : hash));
+        } else {
+          window.location.replace(repoBase);
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <p>Redirecting to <a href="/BuildJournal/">BuildJournal</a>…</p>
+  </body>
+</html>
