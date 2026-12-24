@@ -8,6 +8,27 @@ BuildJournal is a developer-focused project journaling application that combines
 
 ---
 
+## Screenshots
+
+### Dashboard (Dark Mode)
+![BuildJournal Dashboard — Dark Mode](docs/screenshots/dashboard-dark.png)
+
+### Split-Pane Markdown Journal Editor
+![BuildJournal Markdown Journal Editor](docs/screenshots/journal-editor.png)
+
+### Visual Timeline & History
+![BuildJournal Project Timeline](docs/screenshots/timeline.png)
+
+### Knowledge Base & Code Search (Light Mode)
+![BuildJournal Knowledge Base — Light Mode](docs/screenshots/knowledge-base-light.png)
+
+### Mobile Responsive Layout
+<p align="center">
+  <img src="docs/screenshots/mobile-dashboard.png" alt="BuildJournal Mobile Responsive Dashboard" width="320" />
+</p>
+
+---
+
 ## Features
 
 - **Project Management**

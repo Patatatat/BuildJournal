@@ -126,6 +126,17 @@ html.light .hljs {
   color: #1e293b;
   background: var(--code-bg);
 }
+
+/* Light-mode semantic badge contrast boost */
+html.light .text-indigo-300 { color: #4338ca; }
+html.light .text-cyan-300 { color: #0e7490; }
+html.light .text-emerald-300 { color: #047857; }
+html.light .text-rose-300 { color: #be123c; }
+html.light .text-amber-300 { color: #b45309; }
+html.light .text-violet-300 { color: #6d28d9; }
+html.light .text-teal-300 { color: #0f766e; }
+html.light .text-sky-300 { color: #0369a1; }
+html.light .text-slate-300 { color: #334155; }
 html.light .hljs-comment,
 html.light .hljs-quote { color: #64748b; font-style: italic; }
 html.light .hljs-keyword,
